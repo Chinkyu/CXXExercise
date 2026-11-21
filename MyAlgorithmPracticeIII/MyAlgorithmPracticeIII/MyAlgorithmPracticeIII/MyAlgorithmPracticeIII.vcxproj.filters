@@ -768,6 +768,9 @@
     <ClCompile Include="1372.LongestZigZagPathinaBinaryTree.cpp">
       <Filter>Source Files\Medium</Filter>
     </ClCompile>
+    <ClCompile Include="216.CombinationSumIII.cpp">
+      <Filter>Source Files\Medium</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="380.InsertDeleteGetRandom)1" />
