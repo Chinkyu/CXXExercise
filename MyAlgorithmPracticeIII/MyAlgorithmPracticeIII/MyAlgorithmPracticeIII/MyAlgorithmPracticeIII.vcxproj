@@ -355,7 +355,9 @@
     <ClCompile Include="2177.FindThreeConsequitiveIntegersThatSumto.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="2196.CreateBinaryTreeFromDescriptions.cpp" />
+    <ClCompile Include="2196.CreateBinaryTreeFromDescriptions.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </ClCompile>
     <ClCompile Include="2207.MaximizeNumberofSubsequencesinaString.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
     </ClCompile>
@@ -779,6 +781,7 @@
     <ClCompile Include="576.OutofBoundaryPaths.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
     </ClCompile>
+    <ClCompile Include="622.DesignCircularQueue.cpp" />
     <ClCompile Include="633.SumofSquareNumbers.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
     </ClCompile>
